@@ -9,3 +9,5 @@
 * * Solution:
 * * * Separate the database to different server than http server
 * * * little bit of possibility of scale for db and http server separately   
+* * * Still single point of failure 
+* Vertical scaling 
