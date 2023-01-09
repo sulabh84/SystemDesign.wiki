@@ -13,12 +13,13 @@
 * 2000 requests / sec
 * 2-3 billion active users
 #### Other Considerations
-* Do i need to save images i process per user?
-* Do i need to train my ML models?
-* if the AI Fails, how do i retrain my model?
-* So how much space do i need?
-* Daily sync this data to cold storage, so that it can be later used to retrain ML model offline
-* Are the results personalized?
+* Do i need to save images i process per user? - No
+* Do i need to train my ML models? - extract feature from image to train ML Model
+* if the AI Fails, how do i retrain my model? - if fails save the image for improving the ML algorithm
+* So how much space do i need? - 4kb * 1billion = 4TB/day
+* Daily sync this data to cold storage, so that it can be later used to retrain ML model offline? - ues
+* Are the results personalized? - No
+
 
 
  
