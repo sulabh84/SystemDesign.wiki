@@ -19,6 +19,12 @@
 * So how much space do i need? - 4kb * 1billion = 4TB/day
 * Daily sync this data to cold storage, so that it can be later used to retrain ML model offline? - ues
 * Are the results personalized? - No
+#### Deploying ML models
+* Collect data - prepare good quality datasets
+* Train Model - prepare model by training it with datasets and fine tune the algo
+* Deploy - deploy the ML model such that it can interact with live traffic and give predictions
+
+
 
 
 
