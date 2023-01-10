@@ -23,6 +23,8 @@
 * Collect data - prepare good quality datasets
 * Train Model - prepare model by training it with datasets and fine tune the algo
 * Deploy - deploy the ML model such that it can interact with live traffic and give predictions
+#### ML Model deployment on AWS
+![image](https://user-images.githubusercontent.com/31788288/211478697-c27b456f-5ac1-40c7-a062-50d09efe06b5.png)
 
 
 
