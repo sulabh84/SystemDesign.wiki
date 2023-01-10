@@ -29,6 +29,16 @@
 ![image](https://user-images.githubusercontent.com/31788288/211497707-78f097a1-14f8-482b-875c-0843eff0a4dc.png)
 ![image](https://user-images.githubusercontent.com/31788288/211499247-b7c1de3c-8cb6-4ad3-8659-3d822df6e436.png)
 
+#### Questions
+* How you will do fraud detection? - Lens Managing Service will take care of it
+* How you will run on offline mode? - you can bundle ML models along with app and deploy on Mobile (Feature will be behind toggle)
+* * Drawback of offline mode:
+* * * It will drain lots of battery because of ML processing
+* * * you will not get past data to train your ML model or fine tune your ML model
+* * * you will not get user data
+* * * it will take lots of space
+* * * ML Code can be de-compiled by user and misuse it - 
+* * * * Sol: 1) encrypt ML models, 2) give different ML model to client than running on Server
 
 
 
