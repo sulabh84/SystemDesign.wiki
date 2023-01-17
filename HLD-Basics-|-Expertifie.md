@@ -98,7 +98,7 @@ should be able to provide services to the end user, easily manageable and mainta
 - tracks the status of each of the servers involved based on the response distribute the load - if machine goes down then send request to other live instances
 - three layer to put load balancers : web servers/ app servers / databases
 
-Three algorithms
+Algorithms
   - least connection : requests should be sent to the service which has least connection at a time
   - least bandwidth :  
   - least response time: send request which respond fast
