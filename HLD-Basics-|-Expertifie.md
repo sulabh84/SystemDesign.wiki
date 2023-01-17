@@ -57,6 +57,9 @@ Latency ->
 Throughput ->
    1 hr/4 -> .25 hr/person
    2 hr/50 -> .04 hr/person
-
+```
+###### Availability
+```
+time system is up and running and responding within expected period of time
 
 ```
