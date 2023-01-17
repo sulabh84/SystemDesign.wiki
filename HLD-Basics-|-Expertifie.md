@@ -41,5 +41,22 @@ Pros and Cons:
 ```
 ###### Latency
 ```
+turn around time from request sent to response received for a particular request
+Note: latency should be low and throughput should be high for overall system not for one request
+
+A         B
+ ---------
+  100 KM
+
+Car -> 100 km/hr, 4 people
+Bus -> 50 km/hr, 50 people
+
+Latency -> 
+   Car -> 1 Hr
+   Bus -> 2 Hr
+Throughput ->
+   1 hr/4 -> .25 hr/person
+   2 hr/50 -> .04 hr/person
+
 
 ```
