@@ -19,3 +19,27 @@
 * Client server connection
 * CAP Theorem 
 ##### Dashboards, Monitoring, Alerting and Maintenance
+
+###### Scalability
+```
+Scaling up or down system resources based on traffic 
+Resources:
+  CPU
+  Memory
+  Hard Disk
+  Cache
+Types of Scaling:
+  Horizontal Scaling
+  Vertical Scaling
+Pros and Cons:
+  Initial cost is lesser - HS
+  Under utilization - VS
+  Managing data and load is difficult - HS
+  Migrations are easy -  HS
+  Querying data and performing joins are easy - VS
+  Can't scale if hit on the maximum resource size - VS
+```
+###### Latency
+```
+
+```
