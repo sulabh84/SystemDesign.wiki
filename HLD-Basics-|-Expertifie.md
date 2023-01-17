@@ -5,6 +5,17 @@
 * Estimation
 * * Assumptions - like load on the system
 * * QPS (Query per second) planning - Read QPS, Write QPS 
-* * Capacity planning - 
+* * Capacity planning - amount of cache or memory needed
 * Detailed design and architecture
+* * Apis
+* * Database -> SQL or NoSQL
+* * Tables in the database - Indexing
+* * High level architecture
+* * Load balancing
+* * Sharding
+* * Replication
+* * Caching
+* * Authentication / Authorization
+* * Client server connection
+* * CAP Theorem 
 * Dashboards, Monitoring, Alerting and Maintenance
