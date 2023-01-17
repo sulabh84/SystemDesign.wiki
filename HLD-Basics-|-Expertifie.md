@@ -100,7 +100,7 @@ should be able to provide services to the end user, easily manageable and mainta
 
 Algorithms
   - least connection : requests should be sent to the service which has least connection at a time
-  - least bandwidth :  
+  - least bandwidth : send the request where less size of data sent
   - least response time: send request which respond fast
   - round robin : even distribution of the requests
   - waited round robin (Preferred) : based on the machine capacity like one machine can handle 200 tps and other can 500 tps
