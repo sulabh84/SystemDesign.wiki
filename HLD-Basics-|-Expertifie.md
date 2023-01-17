@@ -1,12 +1,12 @@
 #### Four major parts of HLD
-##### Requirement gathering 
+##### 1) Requirement gathering 
 * Functional requirements
 * Non-functional requirements - Consistency, Availability, Latency, Reliability, Serviceability, Manageability, Security, Scalability 
-##### Estimation
+##### 2) Estimation
 * Assumptions - like load on the system
 * QPS (Query per second) planning - Read QPS, Write QPS 
 * Capacity planning - amount of cache or memory needed
-##### Detailed design and architecture
+##### 3) Detailed design and architecture
 * Apis
 * Database -> SQL or NoSQL
 * Tables in the database - Indexing
@@ -18,7 +18,7 @@
 * Authentication / Authorization
 * Client server connection
 * CAP Theorem 
-##### Dashboards, Monitoring, Alerting and Maintenance
+##### 4) Dashboards, Monitoring, Alerting and Maintenance
 
 ###### Scalability
 ```
