@@ -89,7 +89,5 @@ should be able to provide services to the end user, easily manageable and mainta
       - Encryption and decryption of data over network
     - Hitting the request when keys are compromised
       - 2 way SSL
-      - 
-  
-  
+    - SQL Injection
 ```
