@@ -79,3 +79,17 @@ Response is identical for two similar request in the same instant
 ```
 should be able to provide services to the end user, easily manageable and maintainable
 ```
+###### Security
+```
+  Prevention from attacks 
+    - DDos attack
+      - IP checks - if you get more than X no of requests from a particular IP within a window then do not honor those requests.
+    - Man in middle attack 
+      - someone is looking at the data over the network
+      - Encryption and decryption of data over network
+    - Hitting the request when keys are compromised
+      - 2 way SSL
+      - 
+  
+  
+```
