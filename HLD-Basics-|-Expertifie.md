@@ -60,6 +60,22 @@ Throughput ->
 ```
 ###### Availability
 ```
-time system is up and running and responding within expected period of time
-
+time system is up and running for a defined time period and responding within expected period of time
+(5 9's availability) ->  service will not be down more than 6 minutes within an year
+```
+###### Consistency
+```
+Response is identical for two similar request in the same instant
+```
+###### Reliability
+```
+  Available or consistent (depends on the API contract)
+  Secure
+  Low latency
+  Desired response
+  Backups in case of data loss
+```
+###### Serviceability and Manageability
+```
+should be able to provide services to the end user, easily manageable and maintainable
 ```
