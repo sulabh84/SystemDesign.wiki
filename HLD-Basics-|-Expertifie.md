@@ -106,3 +106,4 @@ Algorithms
   - waited round robin (Preferred) : based on the machine capacity like one machine can handle 200 tps and other can 500 tps
   - IP Hash : based on the IP address send request to specific machine
 ```
+![image](https://user-images.githubusercontent.com/31788288/212974485-56ef64bf-798f-4b9d-9b6d-ebda9bf40168.png)
