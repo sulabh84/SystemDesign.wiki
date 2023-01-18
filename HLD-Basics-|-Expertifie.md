@@ -161,3 +161,21 @@ Calculating Cache hit and miss avg time:
          Avg time = (R*x + 0.2R*Y)/R
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213104636-8b5cb804-b7b2-4873-94e5-7763357f14b2.png)
+
+###### Partitioning/Sharding
+```
+Distribute data across different machines
+
+Advantages
+  - load can be distributed across machine 
+  - performance of the system will improve
+  - availability is relatively higher
+  - distribute data across multiple machines
+
+Scaling:
+  Horizontal (Multiple Machines) -> Partitioning is required
+    - Vertical partitioning
+    - Horizontal partitioning
+  Vertical (Single Machine) -> no partitioning required
+
+```
