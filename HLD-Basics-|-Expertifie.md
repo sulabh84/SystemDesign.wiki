@@ -131,6 +131,8 @@ Ways to store data into the cache and DB:
       - Pros : writes will be faster
       - Cons : if cache dies then might end up loosing data if data is not synced with DB
   - Write through cache : write is performed db as well as cache before returning successful response
-      - 
+      - Pros : Reads are faster for latest data
+               you won't return stale data 
+      - Cons : writes will be very slow since write has to be performed on both DB and Cache
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213104636-8b5cb804-b7b2-4873-94e5-7763357f14b2.png)
