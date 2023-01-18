@@ -118,6 +118,16 @@ Hard disk -> Memory (RAM) -> L1,L2 Cache -> Registers
    <--------------------------------------------
              Time to fetch data increase
 
+80-20 Rule:
+  - In general, 80% of data is queried 20% of the time and 20% of the data is queried 80% of the time
+  - 100GB hard disk then 20GB of Cache
+
+Ways to store data into the cache and DB:
+  - Write around cache : Write happen in DB and cache is updated when data is read from the DB for the first time
+      - Pros : 
+      - cons
+  - Write back cache : write the data into the cache during write call and return the success response and DB is updated async with cache. Read is from the cache if miss then call goes to DB
+  - Write through cache : 
 
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213104636-8b5cb804-b7b2-4873-94e5-7763357f14b2.png)
