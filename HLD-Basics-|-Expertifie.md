@@ -134,5 +134,30 @@ Ways to store data into the cache and DB:
       - Pros : Reads are faster for latest data
                you won't return stale data 
       - Cons : writes will be very slow since write has to be performed on both DB and Cache
+
+Eviction strategies:
+  Removing data from the cache if the cache is full
+  Least recently used : Remove least recently used data
+  Least frequently used : remove least frequently used data
+  Most frequently used
+  Most recently used : remove most recently used data
+  FIFO : remove data in the order the data was inserted
+
+Time to live (TTL): if data is not updated for a specific time then remove it so that stale data will not be served by cache
+
+Cache Hit : data read successfully from cache 
+Cache Miss : data is not present in the cache and call goes to DB to fetch the data
+
+Calculating Cache hit and miss avg time:
+  Time for all the requests to return the response from the cache within a window of H hours
+  Considering 80-20 rule
+     There are total R requests in H hours then the avg time for each request to return the response will be:
+         Cache -> X seconds/request
+         DB ->  Y Seconds/request
+   
+         Cache hit -> 0.8R
+         Cache miss -> 0.2R
+
+         Avg time = (R*x + 0.2R*Y)/R
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213104636-8b5cb804-b7b2-4873-94e5-7763357f14b2.png)
