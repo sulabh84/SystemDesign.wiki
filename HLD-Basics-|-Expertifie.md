@@ -107,3 +107,16 @@ Algorithms
   - IP Hash : based on the IP address send request to specific machine
 ```
 ![image](https://user-images.githubusercontent.com/31788288/212974485-56ef64bf-798f-4b9d-9b6d-ebda9bf40168.png)
+
+###### Cache
+```
+Standard way to store the data near to the user so that response time is faster than the usual time 
+
+Hard disk -> Memory (RAM) -> L1,L2 Cache -> Registers
+   -------------------------------------------->
+               Cost increase
+   <--------------------------------------------
+             Time to fetch data increase
+
+
+```
