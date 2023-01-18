@@ -120,3 +120,4 @@ Hard disk -> Memory (RAM) -> L1,L2 Cache -> Registers
 
 
 ```
+![image](https://user-images.githubusercontent.com/31788288/213104636-8b5cb804-b7b2-4873-94e5-7763357f14b2.png)
