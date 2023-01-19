@@ -182,9 +182,22 @@ Scaling:
       - Pros
         - Its easier to maintain data in one machine
       - Cons 
-        - You can insert more data if machine reaches to full capacity
-        - 
+        - You can't insert more data if machine reaches to full capacity
+        - Joins are difficult, data has to be fetched in the memory and then query can be performed on another partition
     - Horizontal partitioning
+      - Distribution of the same table is across multiple machines
+        - 1st Partition -> User/Order table (A - F)
+        - 2nd Partition -> User/Order table (G - P)
+        - 3rd Partition -> User/Order table (Q - Z)
+        - 4th Partition -> Inventory table (A - P)
+          - Further partition on the table can be made easily created if machine reaches its capacity to store more data
+        - 5th Partition -> Inventory table (Q - Z)
+      - Pros 
+        - scaling up and distributing of data is always possible
+      - Cons
+        - Difficult to maintain the data across multiple machines
+        - Query different machines if you have to fetch the data for multiple users
+        - Joins can be slower
   Vertical (Single Machine) -> no partitioning required
 
 ```
