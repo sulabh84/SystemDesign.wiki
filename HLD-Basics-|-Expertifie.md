@@ -230,3 +230,10 @@ Scaling:
           
 ```
 ![RangeBasedPartitioning](https://user-images.githubusercontent.com/31788288/213519121-cca23acf-bc02-4327-acef-fabc3e4fdf9f.png)
+
+###### Replications
+```
+- Creating a copy of same data to handle fault tolerance, having a better distribution of load and making multiple copies of same data in case of disaster recovery
+- 
+```
+![image](https://user-images.githubusercontent.com/31788288/213530350-1b60aa7f-f1d3-4558-94a7-fe767f185950.png)
