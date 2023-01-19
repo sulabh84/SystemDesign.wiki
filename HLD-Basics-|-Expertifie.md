@@ -175,6 +175,15 @@ Advantages
 Scaling:
   Horizontal (Multiple Machines) -> Partitioning is required
     - Vertical partitioning
+      - Complete table will be stored in single machine
+        - 1st Partition -> User table
+        - 2nd Partition -> Order table
+        - 3rd Partition -> Inventory table
+      - Pros
+        - Its easier to maintain data in one machine
+      - Cons 
+        - You can insert more data if machine reaches to full capacity
+        - 
     - Horizontal partitioning
   Vertical (Single Machine) -> no partitioning required
 
