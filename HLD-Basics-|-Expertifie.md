@@ -166,7 +166,6 @@ Calculating Cache hit and miss avg time:
 ```
 - Distribute data across different machines
 - Partitioning is a logical view and Sharding is a physical view
-- One shard might have multiple partition of the data
 
 Advantages
   - load can be distributed across machine 
@@ -178,9 +177,9 @@ Scaling:
   Horizontal (Multiple Machines) -> Partitioning is required
     - Vertical partitioning
       - Complete table will be stored in single machine
-        - 1st Partition -> User table
-        - 2nd Partition -> Order table
-        - 3rd Partition -> Inventory table
+        - 1st Partition (Machine-1) -> User table
+        - 2nd Partition (Machine-2 or Machine-1)-> Order table
+        - 3rd Partition (Machine-3 or Machine-1) -> Inventory table
       - Pros
         - Its easier to maintain data in one machine
       - Cons 
