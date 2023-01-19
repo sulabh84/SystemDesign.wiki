@@ -165,7 +165,6 @@ Calculating Cache hit and miss avg time:
 ###### Partitioning/Sharding
 ```
 - Distribute data across different machines
-- Partitioning is a logical view and Sharding is a physical view
 
 Advantages
   - load can be distributed across machine 
@@ -199,6 +198,30 @@ Scaling:
         - Difficult to maintain the data across multiple machines
         - Query different machines if you have to fetch the data for multiple users
         - Joins can be slower
+      - Different ways of horizontal partitioning
+        - Hash based approach
+          - Based on Userid (Int64)
+            - Hash can be equivalent to no of machines (10 partition)
+            - UserId%10 -> Partition number to store data
+          - Pros
+            - Easier to figure out shard number and no need to maintain the mapping
+            - Load will be distributed in a better way across machines
+          - Cons
+            - if you plan to add another machine then you need to bring your complete system down and re-distribute the complete data again
+              - Solution : Consistent Hashing
+        - Range based approach
+            - Based on Region
+            - Based on Date
+            - Based on Initials of the name of the user
+            - Partition is based on range so whenever we need to add more partition then only the effected partition needs to be down no need to bring down the other partition
+            - Pros
+              - Easier to manintain the data if you know the shard number
+              - Scaling and re-distribution of data while adding more partition is much more easier compared to hash based approach
+            - Cons
+              - Load might not be evenly distributed 
+              - Data might not be evenly distributed
+              - Mapping has to be maintained to query the data from a particular shard
   Vertical (Single Machine) -> no partitioning required
 
 ```
+![RangeBasedPartitioning](https://user-images.githubusercontent.com/31788288/213519121-cca23acf-bc02-4327-acef-fabc3e4fdf9f.png)
