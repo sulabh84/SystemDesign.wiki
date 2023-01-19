@@ -164,7 +164,9 @@ Calculating Cache hit and miss avg time:
 
 ###### Partitioning/Sharding
 ```
-Distribute data across different machines
+- Distribute data across different machines
+- Partitioning is a logical view and Sharding is a physical view
+- One shard might have multiple partition of the data
 
 Advantages
   - load can be distributed across machine 
