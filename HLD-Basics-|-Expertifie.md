@@ -221,7 +221,12 @@ Scaling:
               - Load might not be evenly distributed 
               - Data might not be evenly distributed
               - Mapping has to be maintained to query the data from a particular shard
+         - Note: we can use Hash and Range based partition in same solution:
+                 Ex: first partition is based on Continent [Range]
+                     Second partition is based on Country [Range]
+                     Third partition is based on UserName [Range]
+                     Fourth partition is based on UserId [Hash]
   Vertical (Single Machine) -> no partitioning required
-
+          
 ```
 ![RangeBasedPartitioning](https://user-images.githubusercontent.com/31788288/213519121-cca23acf-bc02-4327-acef-fabc3e4fdf9f.png)
