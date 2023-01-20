@@ -240,3 +240,17 @@ Scaling:
 ![image](https://user-images.githubusercontent.com/31788288/213671958-d9654b19-b4e7-4b9c-8626-091894d34f91.png)
 ![image](https://user-images.githubusercontent.com/31788288/213672762-5724ac5f-b754-4b24-ba60-8aeb4707240c.png)
 ![image](https://user-images.githubusercontent.com/31788288/213673784-54e8e08c-569e-436f-9ee4-ca3ed2e68dee.png)
+
+###### Consistent Hashing
+```
+Problem: In Hash based partitioning, if new node added then we need to re-balance the data across all the partitions and this will require a down time of complete system
+Solution: Consistent Hashing
+  Disadvantages of Consistent Hashing
+   - There can be a lot of load on one particular shard because of the way we have kept our shards in the ring based on the user id
+   - if one complete shard along with its replication goes down then there is no way to server the request
+
+Solution: Modified Consistent Hashing
+
+```
+![image](https://user-images.githubusercontent.com/31788288/213682466-0ceed243-89df-47ec-a8c8-81d172f0e5fe.png)
+![image](https://user-images.githubusercontent.com/31788288/213685091-9c1ce3d6-f396-433d-a2ec-2d0dd9b845ca.png)
