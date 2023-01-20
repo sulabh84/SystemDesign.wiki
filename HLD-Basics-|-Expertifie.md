@@ -287,3 +287,5 @@ Solution: Modified Consistent Hashing
 
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213716685-f4124655-1f5d-41b7-94af-df7b65d57dbd.png)
+![image](https://user-images.githubusercontent.com/31788288/213727099-c3eb76d3-5771-4e2d-a870-807b4c32deec.png)
+![image](https://user-images.githubusercontent.com/31788288/213730631-0ef3383a-58ca-43b0-908d-d7cc7f71b4eb.png)
