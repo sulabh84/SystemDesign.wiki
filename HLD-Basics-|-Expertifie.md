@@ -329,6 +329,12 @@ SQL ->
     - Durability
   - SQL DBs are preferred when the table are well structured and you want to maintain the transaction functionalities in the DB
 
-NoSQL -> key value stores and preferred over SQL DB whenever the data si 
+NoSQL -> 
+  - key value stores and preferred over SQL DB whenever the data is not well structured and there is good chance of data fields getting modified/added in future
+  - NoSQL DBs are preferred in distributed system environment because of some of the properties they provide out of the Box required for distributed systems
+  - Types:
+    - Graph DB 
+    - Document DB
+    - Columnar DB
 
 ```
