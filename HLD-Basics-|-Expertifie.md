@@ -281,9 +281,9 @@ Solution: Modified Consistent Hashing
     - less no of connections are created compared to above approach
     - Request is hold at the server  and response is returned on the update at the server, also continuous polling is in control compared to the above approach
 
-3) Web Socket Connection: 
+3) Web Socket Connection: bi-directional connection where both client and server initiate the request and server can push the data to the client even if the request is not sent from the client
 
-
+4) Long Polling connection: keep polling the data from the server at a regular interval of time and ignore the response if the response returned from the server is same as before.
 
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213716685-f4124655-1f5d-41b7-94af-df7b65d57dbd.png)
