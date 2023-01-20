@@ -318,3 +318,17 @@ Disadvantages:
 Note: Avoid indexes if system is write heavy system and prefer to create indexes if the system is read heavy system and reads are not based on the primary key
 
 ```
+
+###### SQL Vs NoSQL
+```
+SQL -> 
+  - Relational DB which satisfies ACID properties
+    - Atomicity
+    - Consistency
+    - Isolation
+    - Durability
+  - SQL DBs are preferred when the table are well structured and you want to maintain the transaction functionalities in the DB
+
+NoSQL -> key value stores and preferred over SQL DB whenever the data si 
+
+```
