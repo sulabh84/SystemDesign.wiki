@@ -292,3 +292,29 @@ Questions:
 ![image](https://user-images.githubusercontent.com/31788288/213716685-f4124655-1f5d-41b7-94af-df7b65d57dbd.png)
 ![image](https://user-images.githubusercontent.com/31788288/213727099-c3eb76d3-5771-4e2d-a870-807b4c32deec.png)
 ![image](https://user-images.githubusercontent.com/31788288/213730631-0ef3383a-58ca-43b0-908d-d7cc7f71b4eb.png)
+
+###### Security
+```
+- SSL (Secure socket layer) : Share certificate with your client and you ask your client to send the certificate whenever the request is sent and Server will validate if the certificate shared by the client are valid certificates or not.
+
+- PGP (Pretty good privacy) : Encrypt the request with the public key shared by the partner and sign the request with your private key. Partner will unsign the request with your public key and decrypt the request with their private key
+    - Payload level encryption / decryption 
+    - Both the parties have to share their public keys and private key is used to decrypt the request, public key is used to encrypt the request
+
+- OAuth : Generate tokens and send tokens as part of the request to the server. Tokens are validated and then request is processed.
+
+Attacks:
+  - DDOS : Block the IP if you receive more than the threshold value from particular IP within a time window
+```
+###### Indexing on databases
+```
+-  Faster retrieval of data
+-  Might want to put some constraints based on the indexes in your table
+
+Disadvantages:
+  - Makes your writes slow, Indexes needs to be update every time there is write
+  - overall throughput / latency of the system might decrease if you have too many indexes
+
+Note: Avoid indexes if system is write heavy system and prefer to create indexes if the system is read heavy system and reads are not based on the primary key
+
+```
