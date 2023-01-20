@@ -237,3 +237,6 @@ Scaling:
 - 
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213530350-1b60aa7f-f1d3-4558-94a7-fe767f185950.png)
+![image](https://user-images.githubusercontent.com/31788288/213671958-d9654b19-b4e7-4b9c-8626-091894d34f91.png)
+![image](https://user-images.githubusercontent.com/31788288/213672762-5724ac5f-b754-4b24-ba60-8aeb4707240c.png)
+![image](https://user-images.githubusercontent.com/31788288/213673784-54e8e08c-569e-436f-9ee4-ca3ed2e68dee.png)
