@@ -285,6 +285,9 @@ Solution: Modified Consistent Hashing
 
 4) Long Polling connection: keep polling the data from the server at a regular interval of time and ignore the response if the response returned from the server is same as before.
 
+Questions:
+  - Difference between Web Socket and WebRTCs?
+
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213716685-f4124655-1f5d-41b7-94af-df7b65d57dbd.png)
 ![image](https://user-images.githubusercontent.com/31788288/213727099-c3eb76d3-5771-4e2d-a870-807b4c32deec.png)
