@@ -254,3 +254,36 @@ Solution: Modified Consistent Hashing
 ```
 ![image](https://user-images.githubusercontent.com/31788288/213682466-0ceed243-89df-47ec-a8c8-81d172f0e5fe.png)
 ![image](https://user-images.githubusercontent.com/31788288/213685091-9c1ce3d6-f396-433d-a2ec-2d0dd9b845ca.png)
+
+###### Client Server Connection
+```
+1) Http Connection: Client connects with the server. Handshake is performed between client and server and then the request is sent from client to the server
+
+  Three steps for communication between Client and Server:
+    - Connection Establishment: Handshake
+      - One way handshake
+      - Two way handshake
+    - Processing request
+    - Connection Closed
+  Limitation:
+    - Server can't push the data to the client unless client sends the request for receiving response
+    - Every time you send a request there is a handshake and that will increase overall latency of the request
+  Example:
+    - Uber Driver and Uber Rider
+    - Uber Rider what to check the location of the Driver
+    - Uber Rider has to make connection every second to get the location
+    - So every time Uber Rider needs to make connection first
+    - Every time Uber Rider makes connection it will spend 500 millis for establishing connection
+    - this is an overhead
+
+2) BOSH (Bi-direction stream over Synchronous HTTP) : When the request is sent from the client to the server, the request will be hold by the server for a small time window and if the data on the server has been updated within that time then the response is sent immediately else the data present in the server is sent as a response once the time window is crossed.
+  - Advantages
+    - less no of connections are created compared to above approach
+    - Request is hold at the server  and response is returned on the update at the server, also continuous polling is in control compared to the above approach
+
+3) Web Socket Connection: 
+
+
+
+```
+![image](https://user-images.githubusercontent.com/31788288/213716685-f4124655-1f5d-41b7-94af-df7b65d57dbd.png)
