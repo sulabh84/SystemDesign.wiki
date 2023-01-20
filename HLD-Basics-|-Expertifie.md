@@ -1,3 +1,6 @@
+###### Reference Document
+[High Level Design - HLD.pdf](https://github.com/sulabh84/SystemDesign/files/10469017/High.Level.Design.-.HLD.pdf)
+
 #### Four major parts of HLD
 ##### 1) Requirement gathering 
 * Functional requirements
