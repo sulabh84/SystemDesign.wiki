@@ -341,3 +341,20 @@ NoSQL ->
     - Columnar DB
 
 ```
+###### CAP Theorem
+```
+C -> Consistency
+ - All nodes in the cluster of distributed system has latest data anytime when we query
+A -> Availability
+ - Every node which is live and responsive should return the response within expected time
+P -> Partition Tolerance
+ - even if there is network failure or disturbance in a distributed system environment then user should be able to receive response in the expected time
+
+Note: 
+  - Consistency over availability (Consistent)
+  - Availability over Consistency (Eventually Consistent)
+
+```
+![image](https://user-images.githubusercontent.com/31788288/213882099-756d8094-4095-46fb-b1dd-92095e2425c0.png)
+![image](https://user-images.githubusercontent.com/31788288/213882287-6884e053-e6d5-4a43-bee1-868f9a9b338e.png)
+![image](https://user-images.githubusercontent.com/31788288/213882423-7d999db9-5182-477d-81ac-fe3e60fe0cfb.png)
