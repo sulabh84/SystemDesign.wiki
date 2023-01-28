@@ -9,4 +9,5 @@
 
 #### Non-Functional Requirement
 * Low latency - within a second
+* Availability
 * 
