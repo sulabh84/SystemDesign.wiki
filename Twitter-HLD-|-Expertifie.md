@@ -43,6 +43,10 @@
       - ~1200M writes request per day
         - 1200 * 10^6 / 60*60*24 = 1200 * 10^6 / 10^5
         - 12000 QPS for writing
+      - Load might not be evenly distributed across the day, so it might be possible that you see more spike in few hours than what you expect from above calculation
+      - Multiplier factor -> 1.5
+      - Read = 5000 * 1.5 = 7500 QPS
+      - Write = 12000 * 1.5 = 18000 QPS 
   - Capacity - at least an year
 
 #### Detailed Design
@@ -55,4 +59,6 @@
   - FetchLatestTweets(Userid)
   - FollowUser(UserId -> Follower, Userid -> Followee)
 * Tables
+  - User Table (1000 bytes)
+    - UserId(PK), Name, DoB, Phone Number, Email Address, Profile Picture, Creation TimeStamp
   - 
