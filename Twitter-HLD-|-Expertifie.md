@@ -20,7 +20,39 @@
   - Data transfer should be secure - Request and response should be encrypted
   - Backup to retrieve data for disaster recovery
 * Estimations
+  - Assumptions
+    - 500M users in an year 
+    - 100M daily active users
+    - 50k new users signing up daily bases
+    - On an avg. 50% of the active user will create 1 tweet
+    - every active user gives 10 reactions
+    - every user will follow another user on an avg in a day
+    - on an avg a user will check for the latest tweets 5 times
   - QPS - for a second
     - Read QPS 
-    - Write QPS 
+      - 10M (User Login)
+      - 100M*5 (Fetch latest Tweets)
+        - 500 * 10^6 / 60*60*24 = 500 * 10^6 / 10^5
+        - 5000 QPS for reading
+    - Write QPS (in a day)
+      - 50k (Create profile)
+      - 1M (Update Profile)
+      - 50M (Create Tweets)
+      - 100M*10 (Reactions)
+      - 100M (Follow) 
+      - ~1200M writes request per day
+        - 1200 * 10^6 / 60*60*24 = 1200 * 10^6 / 10^5
+        - 12000 QPS for writing
   - Capacity - at least an year
+
+#### Detailed Design
+* APIs
+  - CreateProfile() returns success/failure
+  - UserLogin(string username, string password)
+  - UpdateProfile(List<Fields>, List<Value>) 
+  - CreateTweet(UserId,String TweetContent)
+  - ReactOnTweet(Userid, tweetId, ReactionType, Content)
+  - FetchLatestTweets(Userid)
+  - FollowUser(UserId -> Follower, Userid -> Followee)
+* Tables
+  - 
