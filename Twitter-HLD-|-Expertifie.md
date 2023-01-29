@@ -60,5 +60,11 @@
   - FollowUser(UserId -> Follower, Userid -> Followee)
 * Tables
   - User Table (1000 bytes)
-    - UserId(PK), Name, DoB, Phone Number, Email Address, Profile Picture, Creation TimeStamp
-  - 
+    - UserId(PK), Name, DoB, Phone Number, Email Address, Profile Picture, CreationTimeStamp
+  - Tweet Table (500 bytes)
+    - TweetId(PK), UserId -> Author of the tweet, TweetContent, CreationTimeStamp
+  - Reaction Table (100 Bytes)
+    - ReactionId(PK), TweetId, UserId, ReactionType (Like, Comment), Reaction Details -> only populated for comments, CreationTimeStamp
+  - FollowUser Table (100 bytes)
+    - UserId -> Follower, UserId -> Followee, TimeStamp
+
