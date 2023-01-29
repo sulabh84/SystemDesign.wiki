@@ -68,3 +68,31 @@
   - FollowUser Table (100 bytes)
     - UserId -> Follower, UserId -> Followee, TimeStamp
 
+#### Sharding
+* Horizontal sharding
+  - User Table
+    - Region based shard - 1st level sharding
+      - Hashing based on the userid - 2nd level sharding
+  - Tweet Table
+    - Region based shard
+      - Hashing based on the userid
+  - Reaction Table
+    - Region based shard
+      - Hashing based on the tweetid
+  - FollowUser Table
+    - Region based shard
+      - Hashing based on the userid
+
+#### Replications
+* Master Slave configuration
+  - Data will be written into master and read from the slave
+  - MultiMaster (Master -> Master -> Master) have slaves under them
+
+#### Load balancing
+* Helps in better distribution of load across layers
+* Intelligent Round Robin Strategy for balancing the load between the server/machine
+
+#### Auths (Authentication and Authorization)
+* User is able to login -> authentication
+* To verify if the userId for which the request is made belongs to the same user, check if the tokens belong to the same user or not
+
