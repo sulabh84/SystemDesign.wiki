@@ -19,4 +19,5 @@
   - Right checks for authentication and authorization in the system
   - Data transfer should be secure - Request and response should be encrypted
   - Backup to retrieve data for disaster recovery
+* Estimations
   - 
