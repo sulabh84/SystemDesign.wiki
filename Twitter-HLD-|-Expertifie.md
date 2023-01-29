@@ -95,4 +95,18 @@
 #### Auths (Authentication and Authorization)
 * User is able to login -> authentication
 * To verify if the userId for which the request is made belongs to the same user, check if the tokens belong to the same user or not
+* Authorization -> if the user can access particular APIs/Service with their credentials
 
+#### Monitoring, Alerting, Dashboards, Backups
+* Helps monitor the latency of each of the APIs
+* Monitor success and failure rates of the APIs
+* QPS for each of the APIs
+* Monitoring of caches
+* Alerting:
+  - Alert on failure if requests fails X times in a window of a time (1 hour, 10 mins, 20 mins)
+  - Alerting on the latency -> if X% of the requests from total requests within a window is taking more than t ms to return the result
+* BackUps
+  - Retrieval of data which could be lost because of some bugs
+  - Product Metrics on backups
+    - Create metrics for experiments on backups
+  - Analytics
