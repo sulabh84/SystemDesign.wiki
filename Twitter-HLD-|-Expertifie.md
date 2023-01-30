@@ -48,6 +48,21 @@
       - Read = 5000 * 1.5 = 7500 QPS
       - Write = 12000 * 1.5 = 18000 QPS 
   - Capacity - at least an year
+    - (500M + 50K * 365) * 1000 -> Users
+      - (500M + 400 * 50K)*1000 
+      - 520B bytes
+    - 50M * 365 * 500Bytes -> tweets
+      - 50M * 400 * 500
+      - 100 * 10^5M
+      - 10000B Bytes
+    - 100M * 10 * 365 * 100 -> Reaction
+      - 100 * 10 * 400 * 100M
+      - 40000B bytes
+    - 100M * 365 * 100 -> Follow
+      - 100 * 400 * 100M
+      - 4000B Bytes
+    - ~55000B Bytes total = 55TB total in a year
+    - Note: We have not considered replications here.
 
 #### Detailed Design
 * APIs
