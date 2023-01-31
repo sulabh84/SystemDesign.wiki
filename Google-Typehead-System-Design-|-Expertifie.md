@@ -113,7 +113,8 @@
  - Cache those 20% prefixes
    - Trie -> cache Optimize on read and write
      - Invalidations
-     - Strategy to remove a prefix from the cache
+     - Strategy to remove a prefix from the cache -> LRU
+   - Write Around cache
 
 #### Design
 ![image](https://user-images.githubusercontent.com/31788288/215863999-c6a6c56e-edd3-497d-b2b6-643e00061ab0.png)
