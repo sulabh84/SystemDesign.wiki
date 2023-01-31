@@ -108,7 +108,7 @@
 * same as twitter design
 
 #### caching
-* 80-20 rule
+* 80-20 rule  
  - 80% request 20% data and 20% request 80% data
  - Cache those 20% prefixes
    - Trie -> cache Optimize on read and write
