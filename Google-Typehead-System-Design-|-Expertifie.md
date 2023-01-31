@@ -107,6 +107,14 @@
 #### Monitoring, alearting and backups (2-3 mins)
 * same as twitter design
 
+#### caching
+* 80-20 rule
+ - 80% request 20% data and 20% request 80% data
+ - Cache those 20% prefixes
+   - Trie -> cache Optimize on read and write
+     - Invalidations
+     - Strategy to remove a prefix from the cache
+
 #### Design
 ![image](https://user-images.githubusercontent.com/31788288/215863999-c6a6c56e-edd3-497d-b2b6-643e00061ab0.png)
 ![image](https://user-images.githubusercontent.com/31788288/215864546-16fb6753-dfb0-4376-aa07-e7ecae2607b0.png)
