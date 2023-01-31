@@ -93,6 +93,20 @@
       - 2nd layer -> Range based
         - A-G H-P Q-Z
 
+#### Replication
+* (Suggestion Table) -> upto 5 replications (All server at the same level)
+* (WordFreq Table) -> (Master - Master) -> 2 replications
+
+#### Load balancing
+* Helps in better distribution of load across layers
+* Round Robin strategy for balancing the load between the servers/machine
+
+#### Auths
+* not required
+
+#### Monitoring, alearting and backups (2-3 mins)
+* same as twitter design
+
 #### Design
 ![image](https://user-images.githubusercontent.com/31788288/215863999-c6a6c56e-edd3-497d-b2b6-643e00061ab0.png)
 ![image](https://user-images.githubusercontent.com/31788288/215864546-16fb6753-dfb0-4376-aa07-e7ecae2607b0.png)
