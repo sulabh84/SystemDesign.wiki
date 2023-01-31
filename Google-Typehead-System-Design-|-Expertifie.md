@@ -87,6 +87,11 @@
   - A,B,C...Z -> 26 Instances
     - 2nd layer A is heavily loaded
     - AA - AP, AQ - AZ
+  - Date based sharding -> 
+    - For every day you create a separate shard
+    - Word,Freq
+      - 2nd layer -> Range based
+        - A-G H-P Q-Z
 
 #### Design
 ![image](https://user-images.githubusercontent.com/31788288/215863999-c6a6c56e-edd3-497d-b2b6-643e00061ab0.png)
