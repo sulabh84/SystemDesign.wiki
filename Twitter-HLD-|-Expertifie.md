@@ -112,6 +112,15 @@
 * To verify if the userId for which the request is made belongs to the same user, check if the tokens belong to the same user or not
 * Authorization -> if the user can access particular APIs/Service with their credentials
 
+#### Caching
+80-20 Rule
+* 80% of the request on the system will query for 20% of the data and remaining 20% of the request will be querying on 80% of the data
+* based on number of followers we should decide what data should be cached
+* User Cache -> Cache profiles of celebrities and famous personalities
+* Tweet cache -> Store the data for recent tweets from famous personalities
+* Eviction Strategy -> LRU(Least Recently used)
+* use write around cache -> to write data into the cache
+
 #### Monitoring, Alerting, Dashboards, Backups
 * Helps monitor the latency of each of the APIs
 * Monitor success and failure rates of the APIs
