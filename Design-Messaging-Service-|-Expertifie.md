@@ -1,6 +1,6 @@
 #### Assignment
-Instagram Design
-URL Shortener Design (Tiny URL)
+* Instagram Design
+* URL Shortener Design (Tiny URL)
 
 #### Functional Requirements
 
