@@ -45,7 +45,38 @@
 
 #### Detailed Design
 * APIs
-  - 
+  - SendMessage
+  - ReceiveMessage
+  - ChangeMessageStatus
+  - CheckLatestStatusOfMessage
+  - CheckUserStatus
+* Database
+  - Message Table
+    - MessageId (PK)
+    - UserId -Sender
+    - UserId -Receiver
+    - MessageStatus - (Sent, Delivered, Seen)
+    - CreationTimestamp
+    - Message Content (In Case of Media URL will be stored)
+  - Blob Storage (To store medias & lies closer to the server for lower network I/O)
+    - Bytes
+    - Url
+
+#### Sharding
+* Messages can be shard based on the userId
+  - Region based sharding
+    - Consistent Hashing based on the userId so that all the messages for the user lies in the same shard
+
+#### Replication
+* Master - Slave replication
+  - where writes in the master and p copies in slave out of x replications
+* Look up to know the copies in which the data is written
+
+#### Encryption/Decryption
+* User1 -> User2
+  - Encrypt the message for the user2 with the public key of user2
+  - user2 will decrypt the message with private key
+
 ![image](https://user-images.githubusercontent.com/31788288/218538761-cc8376b4-e64c-4a2f-80e3-b79eb0dc3622.png)
 
    
