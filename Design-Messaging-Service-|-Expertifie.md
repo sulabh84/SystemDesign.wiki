@@ -45,7 +45,7 @@
 
 #### Detailed Design
 * APIs
-
+  - 
 ![image](https://user-images.githubusercontent.com/31788288/218538761-cc8376b4-e64c-4a2f-80e3-b79eb0dc3622.png)
 
    
