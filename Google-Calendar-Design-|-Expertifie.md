@@ -88,7 +88,7 @@
     - NotificationId
     - EventId
     - NotificationTime
-    - CreationTimestamp
+    - EventTimestamp
 
 ![image](https://user-images.githubusercontent.com/31788288/218823847-5c8e7aa1-654a-4149-9f7d-6bec55e0cc02.png)
 ![image](https://user-images.githubusercontent.com/31788288/218822839-084fe363-feb5-4bc5-84aa-ef90ef451cba.png)
