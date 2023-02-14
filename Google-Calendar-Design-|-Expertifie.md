@@ -70,14 +70,20 @@
     - EventId
     - UserId -> Owner
     - CreationTimestamp
+    - UpdatetTimestamp
     - EventDetails
     - EventTimestamp
     - EventDuration
     - List<UserIds> -> Invitees
     - MeetingLink
+    - EventStatus -> (Active, Deleted)
   - EventInvitees
     - UserId -> Invitee
     - EventId 
     - PK -> (UserId, EventId)
     - Index on UserId
-
+  - Notification
+    - NotificationId
+    - EventId
+    - NotificationTime
+    - CreationTimestamp
