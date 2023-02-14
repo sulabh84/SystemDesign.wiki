@@ -61,13 +61,14 @@
   - GetMeetingDetails(MeetingId)  -> Read
 * Tables
   - Users
-    - UserId
+    - UserId(PK)
     - UserName
     - Password -> Encrypted
     - Email
     - CreationTimestamp
+      - Index on email
   - Events
-    - EventId
+    - EventId(PK)
     - UserId -> Owner
     - CreationTimestamp
     - UpdatetTimestamp
@@ -77,11 +78,12 @@
     - List<UserIds> -> Invitees
     - MeetingLink
     - EventStatus -> (Active, Deleted)
+      - Index on UserId (Owner)
   - EventInvitees
     - UserId -> Invitee
     - EventId 
-    - PK -> (UserId, EventId)
-    - Index on UserId
+      - PK -> (UserId, EventId)
+      - Index on UserId
   - Notification
     - NotificationId
     - EventId
