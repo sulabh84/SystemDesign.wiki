@@ -40,3 +40,35 @@
   - AddRatings -> Driver, Rider (HTTP)
   - GetRideHistory -> Driver, Rider (HTTP)
 
+#### Database Design
+* Rider
+  - RiderId
+  - RiderName
+  - Contact Details
+  - CreationTimeStamp
+  - OverAllRating
+* Driver
+  - DriverId
+  - DriverName
+  - Contact Details
+  - CreationTimestamp
+  - Car details
+  - OverAllRating
+* Ride
+  - RideId
+  - DriverId
+  - RiderId
+  - RideTime
+  - PaymentDetails
+  - RideDuration
+  - CreationTimestamp
+  - Source
+  - Destination
+  - RideStatus
+  - Rating from Rider to Driver
+  - Rating from Driver to Rider
+
+
+![image](https://user-images.githubusercontent.com/31788288/219766930-585891a9-8e27-4c07-9545-e6bc0e8da686.png)
+![image](https://user-images.githubusercontent.com/31788288/219767054-22aa14b6-0991-433a-8d08-4af5a0913ddb.png)
+
