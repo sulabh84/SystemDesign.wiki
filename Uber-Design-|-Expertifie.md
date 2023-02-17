@@ -30,6 +30,7 @@
   - Login Apis -> Driver, Rider (HTTP)
   - Request Ride -> Rider (HTTP with BOSH)
   - Accept Ride -> Driver
+  - Web sockets are always established with the driver so that requests for the rides can be sent to the driver, alternative is to do long polling for the driver
   - Web socket connection established for rider as well as driver once the ride is accepted (Rider with server, Driver with server)
     - Share live location of both rider and driver 
     - Show the ETAs to the driver/rider
