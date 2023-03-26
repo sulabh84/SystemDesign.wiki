@@ -44,6 +44,15 @@
 
 #### Transaction Locks
 * At any given point there can be multiple read locks or there can only one write lock
+* Deadlock 
+```
+  ReadT1 -> X
+  ReadT2 -> X
+  WriteT1 -> Fail (Unless T2 leaves Read Lock, T1 Can't take write lock)
+  WriteT2 -> Fail (Unless T1 leaves Read lock, T2 Can't take write lock)
+```
+* 
+
 
 #### Questions
 * what is two phase commit 
