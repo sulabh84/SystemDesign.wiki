@@ -31,6 +31,7 @@
 * Durability
   - persist when the transaction commits
 ```
+   Problem with two transactions without locks:
        Transaction T1                   Transaction T2
           Read(X)
         x=x+1 -> 43
