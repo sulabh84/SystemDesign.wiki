@@ -18,4 +18,19 @@
 * Clustered - sorting is performed on the table. By default there can be only one clustered index
 * Non-Clustered indexes - index is sorted but data might not be present in the sorted order. indexes are sorted separately
 
+#### ACID
+* Atomicity 
+  - no partial update in a transaction. 
+  - All or None
+* Consistency 
+  - Both DB and application layer are responsible for maintaining consistency. 
+  - DB can enforce invariants. If data is deleted from primary table then foreign table should also delete it for consistency
+* Isolation
+  - Multiple transactions occur concurrently without leading to inconsistency in data
+  - Change occurring in other transaction would not be visible to another transaction until committed 
+* Durability
+  - persist when the transaction commits
+
+
+
 
