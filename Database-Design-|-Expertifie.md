@@ -60,6 +60,25 @@
     - CommitT1
     - ReadT2
     - WriteT2
+* To maintain Isolation / Consistency / Atomicity and durability
+  - Avoid Dirty Read
+    - Read the data only when it is committed
+  - Avoid Dirty Write
+    - Overwrite the data which has be committed
+    - Solution
+      - Serial Execution
+        - One thread at a time can read/write data for a particular row
+        - Bad solution - Not scalable
+      - Read-Write lock mechanism
+        - Read Lock (Shared) - Multiple Read Locks on a row 
+        - Write Lock (Mutex) - Only one write on a row
+          - Deadlock - Preferences based on aging and other parameters
+          - Overhead to maintain these details
+      - Optimistic Locking
+        - at the time of commit, transaction will check if the read data is same at the time of commit if yes then commit otherwise rollback the transaction
+        - Check when transaction Commits
+        - No need to take unnecessary locks on a row
+        - Helps to detects stale reads
 
 
 
