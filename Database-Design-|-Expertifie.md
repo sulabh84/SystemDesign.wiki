@@ -34,3 +34,7 @@
 
 
 
+#### Questions
+* what is two phase commit 
+* Service level aggregation
+* Change data capture methodology
