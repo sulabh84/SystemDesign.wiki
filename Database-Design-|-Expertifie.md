@@ -30,7 +30,16 @@
   - Change occurring in other transaction would not be visible to another transaction until committed 
 * Durability
   - persist when the transaction commits
-
+```
+       Transaction T1                   Transaction T2
+          Read(X)
+        x=x+1 -> 43
+          Write(X)
+                                           Read(X)
+                                          x=x+1 -> 43
+         Commit(X)                         Write(X)
+                                           Commit(X)
+```
 
 
 
@@ -38,3 +47,6 @@
 * what is two phase commit 
 * Service level aggregation
 * Change data capture methodology
+
+
+
