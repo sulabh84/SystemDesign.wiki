@@ -42,7 +42,8 @@
                                            Commit(X)
 ```
 
-
+#### Transaction Locks
+* At any given point there can be multiple read locks or there can only one write lock
 
 #### Questions
 * what is two phase commit 
