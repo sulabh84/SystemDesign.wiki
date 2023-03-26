@@ -51,7 +51,16 @@
   WriteT1 -> Fail (Unless T2 leaves Read Lock, T1 Can't take write lock)
   WriteT2 -> Fail (Unless T1 leaves Read lock, T2 Can't take write lock)
 ```
-* 
+  - Solution -> Aging Mechanism
+    - ReadT1
+    - ReadT2
+    - WriteT1 -> Force T2 to leave the lock
+    - ReadT2 is gone
+    - WriteT1
+    - CommitT1
+    - ReadT2
+    - WriteT2
+
 
 
 #### Questions
