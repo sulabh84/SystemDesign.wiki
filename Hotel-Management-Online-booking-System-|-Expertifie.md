@@ -21,5 +21,23 @@
   - Gym
   - Spa
   - Pool
+* Housekeeping logs maintenance for the hotel
 
+#### Step1: Figure out all the actors
+* Customer / Guest
+* Receptionist
+* HouseKeeper
+* HotelManager
+* System
+
+#### Step2: Figure out all the use cases
+* Add/Remove/Update room availability
+* Book/Cancel room, amenities and services
+* Search Capabilities
+* Fetch Booking Details
+* Notifications
+* Payments
+* Housekeeping logs
+
+#### Step3: Classes / Entities
 
