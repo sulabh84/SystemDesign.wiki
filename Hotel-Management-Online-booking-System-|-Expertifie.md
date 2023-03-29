@@ -1,0 +1,25 @@
+#### Requirements
+* System should allow user to book rooms of different categories:
+  - Delux
+  - Standard
+  - Suite
+* Search the room availability
+  - Date
+  - Type
+* System should be able to see the booking details, details of the person who has booked the room
+* Cancellation of booking should be allowed and refund should be initiated by the system if the booking is cancelled before 24 hours 
+* Send notifications
+  - Booking Confirmation 
+  - Check in Notification
+  - Check out Notification
+* Customer should be able to make prepayment as well as they should be able to make payments post checkout of some of the services used in the hotel
+* Customer should be able to add different services
+  - Food
+  - Beverages
+  - Room service
+* Book Amenities - Provided as booking
+  - Gym
+  - Spa
+  - Pool
+
+
