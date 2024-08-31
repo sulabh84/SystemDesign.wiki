@@ -1,4 +1,4 @@
-# LinkedIn post
+# Linkedin post
 ![image](https://github.com/user-attachments/assets/8dc17c31-41c5-4643-b7ea-34827ebaaa3e)
 ![image](https://github.com/user-attachments/assets/330d537b-135c-4aab-962c-cc4fd5634ca5)
 ![image](https://github.com/user-attachments/assets/10fc354d-dd4e-4204-8332-7d7d6c8eb08e)
