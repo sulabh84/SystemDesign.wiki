@@ -12,6 +12,7 @@
 #### CQRS Pattern
   - ![image](https://github.com/user-attachments/assets/c3b5a267-cef5-45c4-9822-c85440ec6d65)
 #### Bulkhead Pattern
+  - [bulkhead-pattern description](https://www.geeksforgeeks.org/bulkhead-pattern/)
   - ![image](https://github.com/user-attachments/assets/ce54feef-4531-4bc6-815d-a61b1e6bba05)
 #### Sidecar Pattern
   - ![image](https://github.com/user-attachments/assets/e71e2e8f-3619-4b10-b824-5d601c9f29bf)
