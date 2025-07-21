@@ -14,6 +14,7 @@
 #### Bulkhead Pattern
   - [bulkhead-pattern description](https://www.geeksforgeeks.org/bulkhead-pattern/)
   - ![image](https://github.com/user-attachments/assets/ce54feef-4531-4bc6-815d-a61b1e6bba05)
+  - [SpringBootExample](https://medium.com/@metehanersoy/%EF%B8%8F-bulkhead-pattern-crash-proof-microservices-with-spring-boot-20888e1fb4b3)
 #### Sidecar Pattern
   - ![image](https://github.com/user-attachments/assets/e71e2e8f-3619-4b10-b824-5d601c9f29bf)
 #### API Composition Pattern
