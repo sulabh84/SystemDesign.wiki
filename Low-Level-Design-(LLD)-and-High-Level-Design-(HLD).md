@@ -30,7 +30,7 @@
 ## Design Pattern
 ### Creational
 #### Factory & Abstract Factory
-* sadfsad
+* 
 * sadfsad
 * sadfsad
 * sadfsad
