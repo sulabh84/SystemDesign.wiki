@@ -30,8 +30,8 @@
 ## Design Pattern
 ### Creational
 #### Factory & Abstract Factory
-* 
-* sadfsad
+* Factory - Shape <<interface>> => Circle, Square, Rectangle [these have draw() method]
+* Abstract Factory - factory of factories
 * sadfsad
 * sadfsad
 * sadfsad
